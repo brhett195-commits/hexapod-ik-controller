@@ -15,6 +15,20 @@ but this one still works and is the fallback.
 
 Build and video: [rhettbrewer.dev](https://rhettbrewer.dev)
 
+## More clips
+
+<p>
+  <img src="media/hexapod-balance.gif" width="49%" alt="The hexapod keeping its body level on a tilting cushion">
+  <img src="media/hexapod-first-steps.gif" width="49%" alt="The hexapod's first steps, still on a tether cable">
+</p>
+
+Left: self-balancing. I tilt the cushion under it and the phone's gyro keeps the body level. Right: its first steps,
+still on a tether cable, before the gaits were tuned.
+
+## The control page
+
+<img src="media/controller-app.jpg" width="600" alt="The browser control page: two joysticks, a 3D view of the robot, gait and stabilize buttons">
+
 ## Building it
 
 Open the folder in Android Studio (File → Open), connect the Maestro to the phone over USB, and run.
