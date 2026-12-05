@@ -1,5 +1,10 @@
 # Hexapod IK controller
 
+<p>
+  <img src="media/hexapod-patio.gif" width="49%" alt="The hexapod walking across a patio">
+  <img src="media/hexapod-grass.gif" width="49%" alt="The hexapod walking on grass">
+</p>
+
 The first Android app I wrote for my hexapod (June-July 2026). An Android phone rides on the robot, talks to a
 Pololu Maestro servo controller over USB, and does all the walking math itself: inverse kinematics for each leg,
 three gaits, and IMU body levelling from the phone's gyro. The phone also hosts a web page, so I can drive it from
